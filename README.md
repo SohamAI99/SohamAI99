@@ -38,33 +38,43 @@ I enjoy working at the intersection of software engineering and AI, turning comp
 
 I believe AI should do more than generate responses. It should solve problems, make decisions, and get things done.
 
+---
+
 ## `> ls ./tech-stack`
 
-**LANGUAGES**
+<div align="center">
+
+### LANGUAGES
 
 <p>
 <img src="https://skillicons.dev/icons?i=python,java,cpp,js" />
 </p>
 
-**AI & MACHINE LEARNING**
+### AI & MACHINE LEARNING
 
 <p>
 <img src="https://skillicons.dev/icons?i=sklearn" />
 </p>
 
-`LangChain` · `LangGraph` · `Scikit-learn` · `Pandas` · `NumPy` · `MLflow`
+<p>
+<code>LangChain</code> · <code>LangGraph</code> · <code>Scikit-learn</code> · <code>Pandas</code> · <code>NumPy</code> · <code>MLflow</code>
+</p>
 
-**BACKEND & DEVELOPMENT**
+### BACKEND & DEVELOPMENT
 
 <p>
 <img src="https://skillicons.dev/icons?i=fastapi,django,flask,react,mysql,firebase" />
 </p>
 
-**TOOLS & INFRASTRUCTURE**
+### TOOLS & INFRASTRUCTURE
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,docker,linux,aws,vscode" />
 </p>
+
+</div>
+
+---
 
 ## `> ./featured-projects`
 
@@ -75,6 +85,8 @@ I believe AI should do more than generate responses. It should solve problems, m
 | ▣ **TrackMates** | Accountability and productivity application. |
 | ◇ **FundNest** | Finance-focused application. |
 
+---
+
 ## `> git stats --all`
 
 <div align="center">
@@ -83,9 +95,13 @@ I believe AI should do more than generate responses. It should solve problems, m
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SohamAI99&layout=compact&theme=tokyonight&hide_border=true" />
 
+<br/>
+
 <img width="65%" src="https://streak-stats.demolab.com?user=SohamAI99&theme=tokyonight&hide_border=true" />
 
 </div>
+
+---
 
 ## `> establish_connection()`
 
@@ -94,32 +110,34 @@ I believe AI should do more than generate responses. It should solve problems, m
 <a href="https://www.linkedin.com/in/soham-lamb-baa32b286/">
 <img src="https://skillicons.dev/icons?i=linkedin" width="40" />
 </a>
-&nbsp;
+&nbsp;&nbsp;
 <a href="https://kaggle.com/sohamlamb">
 <img src="https://cdn.simpleicons.org/kaggle/20BEFF" width="40" />
 </a>
-&nbsp;
+&nbsp;&nbsp;
 <a href="https://instagram.com/im_soham.lamb">
 <img src="https://skillicons.dev/icons?i=instagram" width="40" />
 </a>
-&nbsp;
+&nbsp;&nbsp;
 <a href="mailto:sohamlamb31@gmail.com">
 <img src="https://skillicons.dev/icons?i=gmail" width="40" />
 </a>
 
 </div>
 
----
+<br/>
 
-<div align="center">
-
-```bash
+<pre align="left">
 $ whoami
 SohamAI99
 
 $ echo "The future is built, not predicted."
 The future is built, not predicted.
-```
+
+$ _
+</pre>
+
+<div align="center">
 
 **END OF TRANSMISSION.**
 
